@@ -1,6 +1,6 @@
 # Welcome to the hllo-world wiki!
 
-<img src = './title.jpg' width='80%' height='80%'>
+<img src = './icon_yscec3.png' width='80%' height='80%'>
 
 ```
 
